@@ -6,7 +6,7 @@
 
 Let $F$ be a nonarchimedean local field and let $G$ be the group of $F$-points of a connected reductive group over $F$. Is every irreducible supercuspidal complex representation of $G$ compactly induced from an open subgroup which is compact modulo the center?
 
-I began by asking ChatGPT to look for counterexamples in rank two. The search led instead to an argument in arbitrary rank. I am still checking the proof. The manuscript treats cuspidal representations over any field of characteristic different from the residue characteristic of $F$.
+I began by asking ChatGPT (Astra 6.3) to look for counterexamples in rank two. The search led instead to an argument in arbitrary rank. I am still checking the proof. The manuscript treats cuspidal k-representations, where k is any field of characteristic different from the residue characteristic of $F$.  An appendix extends the results to covering groups, e.g., metaplectic groups.  
 
 ## Why keep the drafts?
 
